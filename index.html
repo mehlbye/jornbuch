@@ -77,7 +77,12 @@
 							</p>
 							
 
-							<div class="row">
+							<form id="soeg" role="search" action="#portfolio" hidden style="max-width: 30em; margin: 0 auto 2em auto;">
+								<input type="text" id="soeg-felt" placeholder="Søg i foredrag" aria-label="Søg i foredrag" autocomplete="off" enterkeyhint="search" />
+								<p id="soeg-status" role="status" style="min-height: 1.75em; margin: 0.5em 0 0 0; font-size: 0.8em;"></p>
+							</form>
+
+							<div class="row" id="foredrag-liste">
 								<div class="col-4 col-12-mobile">
 									<article class="item">
 										<a class="image fit"><img src="images/pic02.jpg" alt="" /></a>
@@ -258,7 +263,7 @@
 									<article class="item">
 										<a class="image fit"><img src="images/pic66.jpg" alt="" /></a>
 										<header>
-											<p style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Senate_Square_-_Senaatintori_-_Senatstorget,_Helsinki,_Finland.jpg" target="_blank" rel="noopener">Matti Mattila</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.da" target="_blank" rel="noopener">CC BY 2.0</a> (beskåret)</p>
+											<p class="foto" style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Senate_Square_-_Senaatintori_-_Senatstorget,_Helsinki,_Finland.jpg" target="_blank" rel="noopener">Matti Mattila</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.da" target="_blank" rel="noopener">CC BY 2.0</a> (beskåret)</p>
 											<h3>Finland</h3>
 											<p class="desc">
 												Mellem Sverige og Rusland
@@ -421,7 +426,7 @@
 									<article class="item">
 										<a class="image fit"><img src="images/pic68.jpg" alt="" /></a>
 										<header>
-											<p style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://guidetoiceland.is/da/rejse-island-koer/thingvellir" target="_blank" rel="noopener">Guide to Iceland</a></p>
+											<p class="foto" style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://guidetoiceland.is/da/rejse-island-koer/thingvellir" target="_blank" rel="noopener">Guide to Iceland</a></p>
 											<h3>Island</h3>
 											<p class="desc">
 												Sagaernes ø og vejen til selvstændighed
@@ -443,7 +448,7 @@
 									<article class="item">
 										<a class="image fit"><img src="images/pic69.jpg" alt="" /></a>
 										<header>
-											<p style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Eingangstor_des_KZ_Auschwitz,_Arbeit_macht_frei_(2007).jpg" target="_blank" rel="noopener">Dnalor 01</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/at/deed.de" target="_blank" rel="noopener">CC BY-SA 3.0 AT</a> (beskåret)</p>
+											<p class="foto" style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Eingangstor_des_KZ_Auschwitz,_Arbeit_macht_frei_(2007).jpg" target="_blank" rel="noopener">Dnalor 01</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/at/deed.de" target="_blank" rel="noopener">CC BY-SA 3.0 AT</a> (beskåret)</p>
 											<h3>Jødeforfølgelserne</h3>
 											<p class="desc">
 												Fra middelalderen til i dag
@@ -714,7 +719,7 @@
 									<article class="item">
 										<a class="image fit"><img src="images/pic71.jpg" alt="" /></a>
 										<header>
-											<p style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Stockhom_Gamla_Stan_Panorama.jpg" target="_blank" rel="noopener">Nordenfan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.da" target="_blank" rel="noopener">CC BY-SA 4.0</a> (beskåret)</p>
+											<p class="foto" style="font-size: 0.7em; line-height: 1.5em; margin: 0 0 1em 0;">Foto: <a href="https://commons.wikimedia.org/wiki/File:Stockhom_Gamla_Stan_Panorama.jpg" target="_blank" rel="noopener">Nordenfan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.da" target="_blank" rel="noopener">CC BY-SA 4.0</a> (beskåret)</p>
 											<h3>Sverige</h3>
 											<p class="desc">
 												Fra arvefjende til broderfolk
@@ -957,6 +962,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/soeg.js"></script>
 
 	</body>
 </html>
